@@ -1,14 +1,15 @@
 ## Hi, I'm Hridoy Debnath
 
-Web developer from Dhaka, Bangladesh, focused on building clean and functional front-end interfaces.
+Software Engineer and Backend Developer from Dhaka, Bangladesh, focused on building clean and functional applications.
 
 ### About Me
-I have a miniature creativity but I like to work smart. I enjoy turning ideas into practical, working web projects, and I'm currently gaining hands-on experience contributing to real-world business applications.
+I have a miniature creativity but I like to work smart. I enjoy turning ideas into practical, working projects, and I'm currently gaining hands-on experience contributing to real-world business applications as a backend developer.
 
 ### Tech Stack
-- Languages: HTML5, CSS3, JavaScript
+- Languages: Java, HTML5, CSS3, JavaScript
+- Backend: Microservices, Node.js
 - Frameworks/Libraries: React, Bootstrap
-- Tools: Git, GitHub, Firebase
+- Tools: Git, GitHub, Docker, Postman, phpMyAdmin, Firebase
 
 ### Featured Projects
 - ai-docgen-tool - AI documentation generator with automation, built with Claude Code
