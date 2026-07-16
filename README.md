@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D2FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Hridoy+Debnath+👋;Software+Engineer+%26+Backend+Developer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D2FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Hridoy+Debnath;Software+Engineer+%26+Backend+Developer;" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  📍 <b>Dhaka, Bangladesh</b>
-</p>
+  📍 <b>Dhaka, Bangladesh</b><br>
+🏢 <b>Software Engineer at</b> <a href="https://github.com/Hekaton-co" target="_blank"><span style="text-decoration: none; border-bottom: none;">Hekaton-co</span></a></p>
 
 ---
 
@@ -12,6 +12,14 @@
 > *Fuelled by creativity, driven by smart execution.* 🚀
 > 
 > I have a miniature creativity but I like to work smart. I enjoy turning ideas into practical, working projects, and I'm currently gaining hands-on experience contributing to real-world business applications as a backend developer.
+
+---
+
+### 🏢 Working at
+<p align="left">
+  <a href="https://github.com/Hekaton-co" target="_blank"><img src="https://img.shields.io/badge/GitHub-Hekaton--co-000000?style=for-the-badge&logo=github&logoColor=white" alt="Hekaton-co GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/hekaton/" target="_blank"><img src="https://img.shields.io/badge/Facebook-Hekaton-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Hekaton Facebook" /></a>
+</p>
 
 ---
 
