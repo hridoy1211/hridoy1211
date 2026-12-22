@@ -4,14 +4,15 @@
 
 <p align="center">
   📍 <b>Dhaka, Bangladesh</b><br>
-🏢 <b>Software Engineer at</b> <a href="https://github.com/Hekaton-co" target="_blank"><span style="text-decoration: none; border-bottom: none;">Hekaton-co</span></a></p>
+  🏢 <b>Software Engineer at</b> <a href="https://github.com/Hekaton-co" target="_blank">Hekaton-co</a>
+</p>
 
 ---
 
 ### 🙋‍♂️ About Me
 > *Fuelled by creativity, driven by smart execution.* 🚀
-> 
-> I have a miniature creativity but I like to work smart. I enjoy turning ideas into practical, working projects, and I'm currently gaining hands-on experience contributing to real-world business applications as a backend developer.
+>
+> I like to keep things simple and work smart. I enjoy turning ideas into practical, working projects, and I'm currently gaining hands-on experience contributing to real-world business applications as a backend developer.
 
 ---
 
@@ -19,13 +20,6 @@
 <p align="left">
   <a href="https://github.com/Hekaton-co" target="_blank"><img src="https://img.shields.io/badge/GitHub-Hekaton--co-000000?style=for-the-badge&logo=github&logoColor=white" alt="Hekaton-co GitHub" /></a>&nbsp;&nbsp;
   <a href="https://www.facebook.com/hekaton/" target="_blank"><img src="https://img.shields.io/badge/Facebook-Hekaton-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Hekaton Facebook" /></a>
-</p>
-
----
-
-### 📈 GitHub Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hridoy1211&theme=react-dark&hide_border=true" alt="Hridoy's Activity Graph" width="100%" />
 </p>
 
 ---
@@ -39,21 +33,22 @@
 
 <h4 align="left">🎨 Frontend & UI</h4>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,js,bootstrap,html,css" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,bootstrap,html,css" alt="Frontend" />
 </p>
 
 <h4 align="left">⚙️ Tools & DevOps</h4>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,firebase" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,firebase,vercel" alt="Tools" />
 </p>
 
 ---
 
 ### 🚀 Featured Projects
-*   **ai-docgen-tool** - AI documentation generator with automation
-*   **hridoyPortfolio** - Personal developer portfolio
-*   **pathshala-client** - Client-side web application
-*   **developer-portfolio** - Personal portfolio website
+- **[Cha Chokro](https://chachokro.vercel.app)** — Real-time, no-login anonymous chat app for small group hangouts
+- **ai-docgen-tool** — AI documentation generator with automation
+- **hridoyPortfolio** — Personal developer portfolio
+- **pathshala-client** — Client-side web application
+- **developer-portfolio** — Personal portfolio website
 
 ---
 
