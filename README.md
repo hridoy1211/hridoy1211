@@ -45,7 +45,7 @@
 
 ### 🚀 Featured Projects
 - **[Cha Chokro](https://chachokro.vercel.app)** — Real-time, no-login anonymous chat app for small group hangouts
-- **ai-docgen-tool** — AI documentation generator with automation
+- **[Medical Center](https://medicenter-a7a6f.web.app/home)** — Online Medical Center
 - **hridoyPortfolio** — Personal developer portfolio
 - **pathshala-client** — Client-side web application
 - **developer-portfolio** — Personal portfolio website
